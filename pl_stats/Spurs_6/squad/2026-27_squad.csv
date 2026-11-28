@@ -7,7 +7,7 @@ playerId,displayName,firstName,lastName,shirtNumber,position,preferredFoot,natio
 109646,Tosin Adarabioyo,Tosin,Adarabioyo,4,Defender,Right,England,GB-ENG,1997-09-24,England,29,197.0,80.0,2026-09-01,False
 221466,Marcos Senesi,Marcos,Senesi,5,Defender,Left,Argentina,AR,1997-05-10,Argentina,29,185.0,78.0,2026-07-01,False
 469142,Jan Paul van Hecke,Jan Paul,van Hecke,6,Defender,Right,Netherlands,NL,2000-06-08,Netherlands,26,189.0,79.0,2026-06-18,False
-487053,Destiny Udogie,Destiny,Udogie,13,Defender,Left,Italy,IT,2002-11-28,Italy,23,186.0,73.0,2022-08-16,False
+487053,Destiny Udogie,Destiny,Udogie,13,Defender,Left,Italy,IT,2002-11-28,Italy,24,186.0,73.0,2022-08-16,False
 441164,Pedro Porro,Pedro,Porro,23,Defender,Right,Spain,ES,1999-09-13,Spain,27,173.0,69.0,2023-07-01,False
 115556,Ben Davies,Ben,Davies,33,Defender,Left,Wales,GB-WLS,1993-04-24,Wales,33,181.0,77.0,2014-07-23,False
 491279,Micky van de Ven,Micky,van de Ven,37,Defender,Left,Netherlands,NL,2001-04-19,Netherlands,25,193.0,81.0,2023-08-08,False
@@ -29,4 +29,4 @@ playerId,displayName,firstName,lastName,shirtNumber,position,preferredFoot,natio
 510281,Sávio,Sávio,Moreira de Oliveira,17,Forward,Left,Brazil,BR,2004-04-10,Brazil,22,179.0,66.0,2026-08-25,False
 154566,Dominic Solanke,Dominic,Solanke,19,Forward,Right,England,GB-ENG,1997-09-14,England,29,187.0,80.0,2024-08-10,False
 438234,Omar Marmoush,Omar Khaled Mohamed Abdelsalam,Marmoush,22,Forward,Right,Egypt,EG,1999-02-07,Egypt,27,180.0,80.0,2026-08-27,True
-550839,Wilson Odobert,Wilson,Odobert,28,Forward,Right,France,FR,2004-11-28,France,21,182.0,76.0,2024-08-16,False
+550839,Wilson Odobert,Wilson,Odobert,28,Forward,Right,France,FR,2004-11-28,France,22,182.0,76.0,2024-08-16,False
