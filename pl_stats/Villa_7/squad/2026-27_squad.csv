@@ -1,7 +1,7 @@
 playerId,displayName,firstName,lastName,shirtNumber,position,preferredFoot,nationality,isoCode,birthDate,birthCountry,age,height_cm,weight_kg,joinDate,onLoan
 433969,Zion Suzuki,Zion,Suzuki,1,Goalkeeper,Right,Japan,JP,2002-08-21,USA,24,190,84.0,2026-08-19,False
 72147,Marco Bizot,Marco,Bizot,40,Goalkeeper,Right,Netherlands,NL,1991-03-10,Netherlands,35,193,88.0,2025-07-15,False
-481283,James Wright,James,Wright,42,Goalkeeper,Right,England,GB-ENG,2004-12-02,England,21,188,77.0,2023-03-31,False
+481283,James Wright,James,Wright,42,Goalkeeper,Right,England,GB-ENG,2004-12-02,England,22,188,77.0,2023-03-31,False
 616076,Owen Asemota,Owen,Asemota,60,Goalkeeper,Left,England,GB-ENG,2008-04-12,England,18,193,,2026-07-01,False
 199796,Matty Cash,Matty,Cash,2,Defender,Right,Poland,PL,1997-08-07,England,29,185,79.0,2020-09-03,False
 184667,Victor Lindelöf,Victor,Lindelöf,3,Defender,Right,Sweden,SE,1994-07-17,Sweden,32,187,82.0,2025-09-01,False
