@@ -7,7 +7,7 @@ playerId,displayName,firstName,lastName,shirtNumber,position,preferredFoot,natio
 232892,Calvin Bassey,Calvin,Bassey,3,Defender,Left,Nigeria,NG,1999-12-31,Italy,26,185.0,76.0,2023-07-28,False
 246301,Jorge Cuenca,Jorge,Cuenca,4,Defender,Left,Spain,ES,1999-11-17,Spain,27,190.0,75.0,2024-08-03,False
 174874,Joachim Andersen,Joachim,Andersen,5,Defender,Right,Denmark,DK,1996-05-31,Denmark,30,192.0,86.0,2024-08-23,False
-166477,Timothy Castagne,Timothy,Castagne,21,Defender,Right,Belgium,BE,1995-12-05,Belgium,30,185.0,80.0,2023-08-29,False
+166477,Timothy Castagne,Timothy,Castagne,21,Defender,Right,Belgium,BE,1995-12-05,Belgium,31,185.0,80.0,2023-08-29,False
 442299,David Affengruber,David,Affengruber,22,Defender,Right,Austria,AT,2001-03-19,Austria,25,185.0,79.0,2026-09-01,False
 169528,Antonee Robinson,Antonee,Robinson,33,Defender,Left,United States,US,1997-08-08,England,29,183.0,73.0,2020-08-20,False
 590032,Bradley Slade,Bradley,Slade,40,Defender,Left,England,GB-ENG,2007-06-30,England,19,,,2026-08-26,False
@@ -22,7 +22,7 @@ playerId,displayName,firstName,lastName,shirtNumber,position,preferredFoot,natio
 577725,Josh King,Josh,King,24,Midfielder,Right,England,GB-ENG,2007-01-03,England,19,187.0,74.0,2024-02-02,False
 184349,Ryan Sessegnon,Ryan,Sessegnon,30,Midfielder,Left,England,GB-ENG,2000-05-18,England,26,178.0,70.0,2024-07-26,False
 209289,Emile Smith Rowe,Emile,Smith Rowe,32,Midfielder,Right,England,GB-ENG,2000-07-28,England,26,182.0,79.0,2024-08-02,False
-552006,Chibby Nwoko,Chibby,Nwoko,34,Midfielder,,England,GB-ENG,2005-12-05,England,20,,,2026-08-26,False
+552006,Chibby Nwoko,Chibby,Nwoko,34,Midfielder,,England,GB-ENG,2005-12-05,England,21,,,2026-08-26,False
 551466,Gonzalo García,Gonzalo,García,7,Forward,Both,Spain,ES,2004-03-24,Spain,22,182.0,74.0,2026-08-03,False
 244042,Rodrigo Muniz,Rodrigo,Muniz Carvalho,9,Forward,Right,Brazil,BR,2001-05-04,Brazil,25,185.0,79.0,2021-08-20,False
 560552,Kevin,Kevin,Santos Lopes de Macedo,11,Forward,Right,Brazil,BR,2003-01-04,Brazil,23,176.0,71.0,2025-09-01,False
