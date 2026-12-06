@@ -12,7 +12,7 @@ code,event,finished,finished_provisional,id,kickoff_time,minutes,provisional_sta
 2645296,11,True,True,101,2026-11-21T15:00:00Z,90,False,True,20,0.0,2,0.0,2,3
 2645314,12,True,True,120,2026-11-29T14:05:00Z,90,False,True,19,2.0,20,0.0,3,3
 2645321,13,True,True,127,2026-12-02T19:30:00Z,90,False,True,20,1.0,14,2.0,2,4
-2645332,14,False,False,138,2026-12-06T14:00:00Z,0,False,False,20,,17,,2,3
+2645332,14,False,False,138,2026-12-06T14:00:00Z,25,False,True,20,0.0,17,0.0,2,3
 2645344,15,False,False,150,2026-12-13T14:00:00Z,0,False,False,18,,20,,3,3
 2645354,16,False,False,160,2026-12-20T14:00:00Z,0,False,False,8,,20,,2,3
 2645358,17,False,False,164,2026-12-26T15:00:00Z,0,False,False,20,,9,,2,3
