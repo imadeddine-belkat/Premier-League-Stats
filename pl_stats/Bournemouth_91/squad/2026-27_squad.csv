@@ -2,7 +2,7 @@ playerId,displayName,firstName,lastName,shirtNumber,position,preferredFoot,natio
 457569,Djordje Petrovic,Djordje,Petrovic,1,Goalkeeper,Right,Serbia,RS,1999-10-08,Serbia,27,194.0,89.0,2025-07-16,False
 40383,Fraser Forster,Fraser,Forster,17,Goalkeeper,Right,England,GB-ENG,1988-03-17,England,38,201.0,93.0,2026-01-02,False
 230650,Michele Di Gregorio,Michele,Di Gregorio,20,Goalkeeper,Right,Italy,IT,1997-07-27,Italy,29,187.0,82.0,2026-08-25,True
-609846,Mack Allan,Mack,Allan,55,Goalkeeper,Right,England,GB-ENG,2006-02-19,England,20,,,2026-09-16,False
+609846,Mack Allan,Mack,Allan,55,Goalkeeper,Left,England,GB-ENG,2006-02-19,England,20,,,2026-09-16,False
 436893,Julián Araujo,Julián,Araujo,2,Defender,Right,Mexico,MX,2001-08-13,USA,25,176.0,70.0,2024-08-13,False
 494521,Adrien Truffert,Adrien,Truffert,3,Defender,Left,France,FR,2001-11-20,Belgium,25,176.0,72.0,2025-06-16,False
 463981,James Hill,James,Hill,5,Defender,Right,England,GB-ENG,2002-01-10,England,24,184.0,73.0,2022-01-05,False

@@ -18,7 +18,7 @@ playerId,displayName,firstName,lastName,shirtNumber,position,preferredFoot,natio
 547027,Habib Diarra,Habib,Diarra,19,Midfielder,Right,Senegal,SN,2004-01-03,Senegal,22,178.0,74.0,2025-07-01,False
 577669,Noah Sadiki,Noah,Sadiki,27,Midfielder,Right,DR Congo,CD,2004-12-17,Belgium,21,173.0,74.0,2025-07-04,False
 484420,Enzo Le Fée,Enzo,Le Fée,28,Midfielder,Right,France,FR,2000-02-03,France,26,173.0,63.0,2025-07-01,False
-696104,Jules Ahoka,Jules,Ahoka,29,Midfielder,Right,DR Congo,CD,2006-05-08,Congo DR,20,,,2026-08-24,False
+696104,Jules Ahoka,Jules,Ahoka,29,Midfielder,Right,DR Congo,CD,2006-05-08,Congo DR,20,190.0,74.0,2026-08-24,False
 84450,Granit Xhaka,Granit,Xhaka,34,Midfielder,Left,Switzerland,CH,1992-09-27,Switzerland,34,186.0,80.0,2025-07-30,False
 570929,Jack Whittaker,Jack,Whittaker,40,Midfielder,Right,England,GB-ENG,2006-10-14,England,20,,,2025-08-24,False
 629583,Tom Proctor,Tom,Proctor,77,Midfielder,,England,GB-ENG,2009-06-19,England,17,,,2026-07-24,False
@@ -30,6 +30,6 @@ playerId,displayName,firstName,lastName,shirtNumber,position,preferredFoot,natio
 699989,Jocelin Ta Bi,Jocelin Ta,Bi,37,Forward,Left,Cote d’Ivoire,CI,2005-02-09,Côte d'Ivoire,21,177.0,,2026-01-16,False
 549940,Malick Fofana,Malick,Fofana,39,Forward,Right,Belgium,BE,2005-03-31,Belgium,21,169.0,61.0,2026-09-01,False
 571088,Trey Samuel-Ogunsuyi,Trey,Samuel-Ogunsuyi,47,Forward,Right,Belgium,BE,2006-11-26,England,20,190.0,80.0,2022-09-13,False
-610820,Felix Scott,Felix,Scott,49,Forward,,England,GB-ENG,2007-12-17,England,18,,,2026-07-24,False
-661313,Juan Angulo,Juan,Angulo,50,Forward,,Ecuador,EC,2008-01-12,Ecuador,18,,,2026-09-01,False
+610820,Felix Scott,Felix,Scott,49,Forward,Right,England,GB-ENG,2007-12-17,England,18,,,2026-07-24,False
+661313,Juan Angulo,Juan,Angulo,50,Forward,Right,Ecuador,EC,2008-01-12,Ecuador,18,193.0,80.0,2026-09-01,False
 604211,Tymur Tutierov,Tymur,Tutierov,57,Forward,Right,Ukraine,UA,2005-06-11,Ukraine,21,183.0,70.0,2024-08-30,False

@@ -2,7 +2,7 @@ playerId,displayName,firstName,lastName,shirtNumber,position,preferredFoot,natio
 485055,Antonín Kinsky,Antonín,Kinsky,31,Goalkeeper,Right,Czech Republic,CZ,2003-03-13,Czechia,23,190.0,83.0,2025-01-05,False
 67089,Martin Dúbravka,Martin,Dúbravka,39,Goalkeeper,Right,Slovakia,SK,1989-01-15,Slovakia,37,190.0,83.0,2026-07-01,False
 214572,Brandon Austin,Brandon,Austin,40,Goalkeeper,Right,England,GB-ENG,1999-01-08,England,27,188.0,82.0,2017-07-22,False
-536108,Luca Gunter,Luca,Gunter,46,Goalkeeper,,England,GB-ENG,2005-03-23,England,21,,,2025-07-25,False
+536108,Luca Gunter,Luca,Gunter,46,Goalkeeper,Right,England,GB-ENG,2005-03-23,England,21,,,2025-07-25,False
 122798,Andy Robertson,Andy,Robertson,3,Defender,Left,Scotland,GB-SCT,1994-03-11,Scotland,32,178.0,64.0,2026-07-01,False
 109646,Tosin Adarabioyo,Tosin,Adarabioyo,4,Defender,Right,England,GB-ENG,1997-09-24,England,29,197.0,80.0,2026-09-01,False
 221466,Marcos Senesi,Marcos,Senesi,5,Defender,Left,Argentina,AR,1997-05-10,Argentina,29,185.0,78.0,2026-07-01,False
