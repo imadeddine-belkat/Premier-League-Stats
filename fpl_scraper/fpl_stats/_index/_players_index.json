@@ -7755,6 +7755,12 @@
       "name": "Yunus Emre Konak"
     }
   },
+  "628799": {
+    "2026-27": {
+      "element": 680,
+      "name": "Dan Casey"
+    }
+  },
   "629068": {
     "2025-26": {
       "element": 779,
@@ -8149,6 +8155,16 @@
     "2025-26": {
       "element": 832,
       "name": "Talla Ndiaye"
+    },
+    "2026-27": {
+      "element": 682,
+      "name": "Talla Ndiaye"
+    }
+  },
+  "749271": {
+    "2026-27": {
+      "element": 681,
+      "name": "Afner Bernardinho Cá"
     }
   }
 }
