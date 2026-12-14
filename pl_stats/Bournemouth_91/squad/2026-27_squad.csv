@@ -12,6 +12,7 @@ playerId,displayName,firstName,lastName,shirtNumber,position,preferredFoot,natio
 242882,Bafodé Diakité,Bafodé,Diakité,18,Defender,Right,France,FR,2001-01-06,France,25,185.0,74.0,2025-08-13,False
 232980,Max Aarons,Max,Aarons,28,Defender,Right,England,GB-ENG,2000-01-04,England,26,178.0,69.0,2023-08-10,False
 620487,Veljko Milosavljevic,Veljko,Milosavljevic,44,Defender,Right,Serbia,RS,2007-06-28,Serbia,19,192.0,,2025-09-01,False
+647654,Harold William,Harold,William,56,Defender,,England,GB-ENG,2007-05-31,England,19,,,2025-07-25,False
 155408,Lewis Cook,Lewis,Cook,4,Midfielder,Right,England,GB-ENG,1997-02-03,England,29,175.0,71.0,2016-07-08,False
 111317,David Brooks,David,Brooks,7,Midfielder,Left,Wales,GB-WLS,1997-07-08,England,29,173.0,62.0,2018-07-01,False
 503139,Alex Scott,Alex,Scott,8,Midfielder,Right,England,GB-ENG,2003-08-21,England,23,178.0,68.0,2023-08-10,False
@@ -20,6 +21,8 @@ playerId,displayName,firstName,lastName,shirtNumber,position,preferredFoot,natio
 201658,Marcus Tavernier,Marcus,Tavernier,16,Midfielder,Left,England,GB-ENG,1999-03-22,England,27,178.0,70.0,2022-08-01,False
 494928,Juanlu Sánchez,Juanlu,Sánchez,24,Midfielder,Right,Spain,ES,2003-08-15,Spain,23,183.0,68.0,2026-08-06,False
 614574,Alex Tóth,Alex,Tóth,27,Midfielder,Right,Hungary,HU,2005-10-23,Hungary,21,181.0,,2026-01-20,False
+678552,Malcom DaCosta,Malcom,DaCosta,51,Midfielder,Right,Ecuador,EC,2008-04-17,Spain,18,193.0,84.0,2025-12-01,False
+658013,Charlie Stevens,Charlie,Stevens,53,Midfielder,,Wales,GB-WLS,2007-05-31,England,19,,,2026-01-18,False
 444102,Evanilson,Francisco Evanilson,de Lima Barbosa,9,Forward,Both,Brazil,BR,1999-10-06,Brazil,27,183.0,80.0,2024-08-16,False
 496208,Ben Gannon-Doak,Ben,Gannon-Doak,11,Forward,Right,Scotland,GB-SCT,2005-11-11,Scotland,21,173.0,65.0,2025-08-18,False
 222683,Justin Kluivert,Justin,Kluivert,19,Forward,Both,Netherlands,NL,1999-05-05,Netherlands,27,173.0,66.0,2023-07-01,False
