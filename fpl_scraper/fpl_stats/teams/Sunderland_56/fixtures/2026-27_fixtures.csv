@@ -23,7 +23,7 @@ code,event,finished,finished_provisional,id,kickoff_time,minutes,provisional_sta
 2645414,22,False,False,220,2027-01-24T14:00:00Z,0,False,False,7,,20,,2,3
 2645424,23,False,False,230,2027-01-31T14:00:00Z,0,False,False,20,,19,,2,3
 2645434,24,False,False,240,2027-02-06T15:00:00Z,0,False,False,2,,20,,3,3
-2645440,25,False,False,246,2027-02-10T20:00:00Z,0,False,False,20,,11,,2,3
+2645440,25,False,False,246,2027-02-09T19:30:00Z,0,False,False,20,,11,,2,3
 2645454,26,False,False,260,2027-02-20T15:00:00Z,0,False,False,9,,20,,3,3
 2645457,27,False,False,263,2027-02-27T15:00:00Z,0,False,False,20,,8,,2,2
 2645474,28,False,False,280,2027-03-03T20:00:00Z,0,False,False,16,,20,,2,3

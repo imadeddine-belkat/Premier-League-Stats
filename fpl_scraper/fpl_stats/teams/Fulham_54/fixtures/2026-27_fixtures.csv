@@ -22,10 +22,10 @@ code,event,finished,finished_provisional,id,kickoff_time,minutes,provisional_sta
 2645403,21,False,False,209,2027-01-16T15:00:00Z,0,False,False,10,,17,,2,3
 2645409,22,False,False,215,2027-01-23T15:00:00Z,0,False,False,2,,10,,3,2
 2645415,23,False,False,222,2027-01-31T14:00:00Z,0,False,False,10,,3,,2,3
-2645429,24,False,False,235,2027-02-06T15:00:00Z,0,False,False,15,,10,,4,2
-2645439,25,False,False,245,2027-02-10T20:00:00Z,0,False,False,18,,10,,2,2
-2645446,26,False,False,251,2027-02-20T15:00:00Z,0,False,False,10,,1,,2,5
-2645459,27,False,False,265,2027-02-27T15:00:00Z,0,False,False,13,,10,,3,2
+2645429,24,False,False,235,2027-02-07T14:00:00Z,0,False,False,15,,10,,4,2
+2645439,25,False,False,245,2027-02-10T19:30:00Z,0,False,False,18,,10,,2,2
+2645446,26,False,False,251,2027-02-20T12:30:00Z,0,False,False,10,,1,,2,5
+2645459,27,False,False,265,2027-02-26T20:00:00Z,0,False,False,13,,10,,3,2
 2645468,28,False,False,274,2027-03-03T20:00:00Z,0,False,False,10,,5,,2,4
 2645479,29,False,False,285,2027-03-13T15:00:00Z,0,False,False,10,,8,,2,2
 2645489,30,False,False,295,2027-03-20T15:00:00Z,0,False,False,14,,10,,4,2
