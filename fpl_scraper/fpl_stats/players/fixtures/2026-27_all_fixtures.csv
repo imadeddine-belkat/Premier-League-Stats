@@ -169,9 +169,9 @@ code,event,finished,finished_provisional,id,kickoff_time,minutes,provisional_sta
 2645356,17,True,True,162,2026-12-27T14:00:00Z,90,False,True,6,3.0,7,1.0,3,2
 2645362,17,True,True,168,2026-12-27T16:30:00Z,90,False,True,18,0.0,16,2.0,2,3
 2645357,17,True,True,163,2026-12-27T19:00:00Z,90,False,True,1,1.0,8,1.0,4,2
-2645370,18,False,False,176,2026-12-29T19:30:00Z,0,False,False,13,,11,,3,3
-2645374,18,False,False,180,2026-12-29T19:30:00Z,0,False,False,5,,19,,4,3
-2645368,18,False,False,174,2026-12-29T20:15:00Z,0,False,False,15,,9,,4,3
+2645370,18,False,True,176,2026-12-29T19:30:00Z,90,False,True,13,5.0,11,0.0,3,3
+2645374,18,False,True,180,2026-12-29T19:30:00Z,90,False,True,5,1.0,19,1.0,4,3
+2645368,18,False,True,174,2026-12-29T20:15:00Z,90,False,True,15,0.0,9,0.0,4,3
 2645366,18,False,False,172,2026-12-30T19:30:00Z,0,False,False,4,,7,,3,2
 2645367,18,False,False,173,2026-12-30T19:30:00Z,0,False,False,3,,8,,3,2
 2645369,18,False,False,175,2026-12-30T19:30:00Z,0,False,False,1,,10,,4,2
