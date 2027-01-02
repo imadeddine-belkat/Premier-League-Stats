@@ -179,7 +179,7 @@ code,event,finished,finished_provisional,id,kickoff_time,minutes,provisional_sta
 2645373,18,True,True,179,2026-12-30T19:30:00Z,90,False,True,18,2.0,17,2.0,2,3
 2645365,18,True,True,171,2026-12-30T20:15:00Z,90,False,True,14,5.0,2,2.0,4,3
 2645371,18,True,True,177,2026-12-30T20:15:00Z,90,False,True,6,4.0,12,0.0,3,2
-2645380,19,False,False,186,2027-01-01T20:00:00Z,0,False,False,9,,13,,3,4
+2645380,19,False,True,186,2027-01-01T20:00:00Z,90,False,True,9,1.0,13,3.0,3,4
 2645378,19,False,False,184,2027-01-02T12:30:00Z,0,False,False,16,,5,,2,4
 2645376,19,False,False,181,2027-01-02T15:00:00Z,0,False,False,12,,1,,2,5
 2645377,19,False,False,183,2027-01-02T15:00:00Z,0,False,False,8,,4,,2,4
